@@ -1,0 +1,22 @@
+:root {
+    --primary: #2563eb;
+    --bg: #f1f5f9;
+    --text: #0f172a;
+    --white: #ffffff;
+}
+
+body { font-family: 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); padding: 20px; }
+.container { max-width: 900px; margin: auto; }
+.card { background: var(--white); padding: 25px; border-radius: 12px; margin-bottom: 20px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-bottom: 15px; }
+input { padding: 10px; border: 1px solid #cbd5e1; border-radius: 6px; }
+button { padding: 10px 15px; border-radius: 6px; border: none; cursor: pointer; font-weight: 600; background: #e2e8f0; transition: 0.2s; }
+button:hover { opacity: 0.8; }
+.btn-primary { background: var(--primary); color: white; }
+.btn-dark { background: var(--text); color: white; }
+.actions-bar { display: flex; gap: 10px; margin-bottom: 20px; align-items: center; }
+table { width: 100%; border-collapse: collapse; }
+th { background: #f8fafc; text-align: left; padding: 12px; border-bottom: 2px solid #e2e8f0; }
+td { padding: 12px; border-bottom: 1px solid #e2e8f0; }
+.btn-delete { background: #fee2e2; color: #ef4444; font-size: 12px; }
+.empty-msg { text-align: center; color: #64748b; padding: 20px; }

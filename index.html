@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Gestión - Tienda</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Gestión de Empleados</h1>
+        
+        <div class="card">
+            <h2>Registro Nuevo</h2>
+            <div class="form-grid">
+                <input type="text" id="nombre" placeholder="Nombre completo">
+                <input type="text" id="puesto" placeholder="Puesto">
+                <input type="number" id="salario" placeholder="Salario">
+                <input type="text" id="idEmp" placeholder="ID de Empleado">
+            </div>
+            <button id="btnAgregar" class="btn-primary">Registrar Empleado</button>
+        </div>
+
+        <div class="card">
+            <h2>Listado de Personal</h2>
+            <div class="actions-bar">
+                <button id="btnMostrar">Ver Todos</button>
+                <button id="btnOrdenar">Ordenar por Salario ↓</button>
+                <input type="text" id="txtFiltro" placeholder="Buscar puesto...">
+                <button id="btnFiltrar" class="btn-dark">Filtrar</button>
+            </div>
+            <div id="lista"></div>
+        </div>
+    </div>
+
+    <script src="logica.js"></script>
+    <script src="interfaz.js"></script>
+</body>
+</html>
